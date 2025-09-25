@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-georgia: Georgia, "Times New Roman", Times, serif;
+}
+/* index.css */
+.mySwiper .swiper-pagination-bullet {
+  background: #a08c76;   /* inactive */
+  opacity: .6;
+}
+.mySwiper .swiper-pagination-bullet-active {
+  background: #f7caa9;   /* active */
+  opacity: 1;
+}
