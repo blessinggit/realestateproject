@@ -96,9 +96,9 @@ const AgentList = () => {
                                     </a>
                                     <div className='flex justify-center pt-2 my-auto'>
                                         <Link to={`/agent/${agent.id}`}>
-                                            <button className='border-2 text-[16px] sm:text-md py-1 px-2 gap-2 flex rounded-full
+                                            <button className='border-2 text-[12px] sm:text-sm py-1 px-2 gap-2 flex rounded-full
                                             hover:bg-orange-500 duration-300 border-orange-500'>
-                                                <IoEyeSharp size={24} className='' />
+                                                <IoEyeSharp size={20} className='' />
                                                 View Portfolio
                                             </button>
                                         </Link>
