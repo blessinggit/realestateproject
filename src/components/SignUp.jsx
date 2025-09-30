@@ -7,7 +7,7 @@ import I3 from '../assets/I3.jpg'
 
 const SignUp = () => {
     return (
-        <div className='max-w-[1640px]'>
+        <div className='max-w-[1640px] mx-auto'>
             <div className='relative w-full h-[550px] inset-0'>
                 <div className='absolute w-full h-full bg-black/60'></div>
                 <img className='w-full h-full object-cover'
