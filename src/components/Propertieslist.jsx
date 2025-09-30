@@ -67,7 +67,7 @@ const Propertieslist = () => {
                 />
                 <button
                     onClick={reset}
-                    className="ml-4"
+                    className="ml-4 "
                 >
                     <VscDebugRestart size={25} className='text-orange-600 cursor-pointer' />
                 </button>

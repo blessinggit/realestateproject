@@ -36,7 +36,7 @@ const AgentList = () => {
             <div className='max-w-[700px] py-3 mx-auto  flex flex-wrap items-center gap-3 justify-center shadow-2xl mt-10'>
                 <input
                     type="text"
-                    className=" border py-1 px-19 text-center rounded-2xl border-orange-300 "
+                    className=" border py-1 px-8 sm:px-19 text-center rounded-2xl border-orange-300 "
                     placeholder="Search by Name...."
                     value={name}
                     onChange={(e) => setName(e.target.value)}
@@ -75,7 +75,7 @@ const AgentList = () => {
                                     </div>
 
                                 </div>
-                                <div className='my-auto '>
+                                <div className='m-auto '>
                                     <h2 className='font-bold font-georgia text-3xl pb-4 '>{agent.name}</h2>
                                     <a href={waHref} target='_blank'
                                         className='font-semibold hover:opacity-80 flex gap-3 pt-2 cursor-pointer text-gray-700'>
@@ -96,7 +96,7 @@ const AgentList = () => {
                                     </a>
                                     <div className='flex justify-center pt-2 my-auto'>
                                         <Link to={`/agent/${agent.id}`}>
-                                            <button className='border-2 py-1 px-2 gap-2 flex rounded-full
+                                            <button className='border-2 text-[16px] sm:text-md py-1 px-2 gap-2 flex rounded-full
                                             hover:bg-orange-500 duration-300 border-orange-500'>
                                                 <IoEyeSharp size={24} className='' />
                                                 View Portfolio

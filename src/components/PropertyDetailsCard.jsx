@@ -73,7 +73,7 @@ const PropertyDetailsCard = () => {
                 <div className='px-2 py-5'>
                     <h1 className=' font-semibold text-xl font-georgia'>Agent Info</h1>
                     <hr className='w-20 lg:w-25 mx-3 border-t-3 border-orange-500 my-2' />
-                    <div className='flex py-5 gap-3'>
+                    <div className='grid sm:flex py-5 gap-3'>
                         <img className=' w-40 rounded-full '
                             src={agent.image} alt='agent-image' />
                         <h2 className='justify-center items-center flex text-2xl font-bold'>{agent.name}</h2>
